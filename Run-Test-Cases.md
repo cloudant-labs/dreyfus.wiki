@@ -1,3 +1,5 @@
+_This is only for dreyfus test to support index purge._
+
 # Configurate and Start couchdb
 ## Add dreyfus into couchdb
 read the links.  
