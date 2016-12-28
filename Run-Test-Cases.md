@@ -40,5 +40,14 @@ ok
 ok
 (node1@127.0.0.1)4> dreyfus_purge_test:test_purge_multiple2().
 ok
+(node1@127.0.0.1)5> dreyfus_purge_test:test_purge_conflict().
+ok
+(node1@127.0.0.1)6> dreyfus_purge_test:test_purge_update().
+ok
 ```
-All the method return `ok` means passed.
+or  
+```
+(node1@127.0.0.1)7> dreyfus_purge_test:test_all().
+ok
+```
+All the method return `ok` means passed.  
