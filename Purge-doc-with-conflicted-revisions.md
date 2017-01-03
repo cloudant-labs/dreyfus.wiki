@@ -155,3 +155,49 @@ macgch:couchdb chguo$ curl -X GET foo:bar@127.0.0.1:15984/target/_design/search/
 {"total_rows":0,"bookmark":"g2o","rows":[]}
 ```
 `0` ___red___ doc and `0` ___green___ doc, all the revisions are purged.
+
+##files
+apple.json
+
+```
+{
+    "_id":"apple",
+    "color":"red",
+    "size":"1"
+}
+```
+green_apple.json
+
+```
+{
+    "_id":"apple",
+    "color":"green",
+    "size":"1"
+}
+```
+
+search.json
+
+```
+{
+    "_id":"_design/search",
+    "views":{},
+    "language":"javascript",
+    "indexes":{
+        "index":{
+            "analyzer":"standard",
+            "index":"function (doc) {\n  index(\"default\", doc._id);\n  if(doc.color) {\n    index(\"color\", doc.color);\n  }\n  if(doc.size) {\n    index(\"size\", doc.size);\n  }\n}\n"
+        }
+    }
+}
+```
+
+replicate.json
+
+```
+{
+    "_id": "replicate1",
+    "source": "http://127.0.0.1:15984/source",
+    "target": "http://127.0.0.1:15984/target"
+}
+```
