@@ -2,13 +2,8 @@ _Only for dreyfus test to support index purge._
 
 # Configurate and Start couchdb
 ## Add dreyfus into couchdb
-read the links.  
-<https://github.com/cloudant/hastings/wiki/Introduce-GeoSpatial-Index-To-CouchDB>  
-and  
-<https://gist.github.com/rnewson/bdb8e84dcd56beb533b1>  
-and  
-<https://cloudant.com/blog/enable-full-text-search-in-apache-couchdb/#.WB9FOZNS1-U>.  
-A new document will be write later.  
+read the link below.  
+<https://github.com/cloudant-labs/dreyfus/wiki/Introduce-dreyfus-into-couchdb>
 
 ## Start `couchdb` 
 Start `couchdb` based on branch `45918-pluggable-storage-engines`.
