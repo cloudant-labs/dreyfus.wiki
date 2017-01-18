@@ -157,3 +157,19 @@ mvn scala:run -Dlauncher=clouseau1
 ## Search
 Feel free to follow our tuturials for search: <https://cloudant.com/for-developers/search/> and <https://cloudant.com/blog/search-faceting-from-scratch–2>. There is also video tutorial available at <https://www.youtube.com/watch?v=IdiCmKINL9g>.
 
+## Reference
+
+Introduce GeoSpatial Index To CouchDB
+<https://github.com/cloudant/hastings/wiki/Introduce-GeoSpatial-Index-To-CouchDB>
+
+Adding dreyfus to couchdb
+<https://gist.github.com/rnewson/bdb8e84dcd56beb533b1>
+
+Enable Full Text Search in Apache CouchDB
+<https://cloudant.com/blog/enable-full-text-search-in-apache-couchdb/#.WB9FOZNS1-U>
+
+Search
+<https://cloudant.com/for-developers/search/>
+
+Build and query a search index
+<https://cloudant.com/blog/search-faceting-from-scratch–2>
