@@ -13,7 +13,6 @@ This file is created by Marboo<http://marboo.io> template file $MARBOO_HOME/.med
 
 ## 2. switch to branch
 	cd couchdb  
-	git checkout 45918-pluggable-storage-engines  
 
 ## 3. modify rebar.config.script
 
